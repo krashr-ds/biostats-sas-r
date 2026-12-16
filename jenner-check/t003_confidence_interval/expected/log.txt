@@ -1,0 +1,65 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Getting Your Feet Wet With SAS
+4             Example 5.2 Confidence Intervals
+5             Reading p. 177-180; Code p. 214  */
+6
+7          /* We randomly select 12 subjects with diagnosed hypertension and record
+8             the age at which they were diagnosed.  Ages, measured in years, are
+9             recorded on each subject and are listed here.  Generate a 95%
+10            confidence interval using SAS for the mean at which patients with
+11            hypertension are diagnosed. */
+12
+13         options ps=64 ls=80;
+NOTE: Option PS changed to 64.
+NOTE: Option LS changed to 80.
+14         data in;
+15         	input age_dx;
+16         	label age='Age at Hypertension Diagnosis';
+17
+18         cards;
+31         run;
+NOTE: Variable age is uninitialized.
+
+NOTE: The data set WORK.IN has 12 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32
+33         title 'Summary Statistics - Age at Diagnosis';
+34
+35         proc means n mean std min max alpha=0.05 clm;
+36         	var age_dx;
+37         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38
+39         title 'Frequency Histogram: Age at Diagnosis';
+40         proc chart;
+41         	vbar age_dx/levels=8 space=0 width=9;
+42         run;
+NOTE: There were 12 observations read from the data set WORK.IN.
+NOTE: PROCEDURE CHART used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43
+44
+45         /* Based on the output:
+46            What is the point estimate for Age at Hypertension Diagnosis?
+47            What is the margin of error?
+48
+49            Re-run the code with alpha=.1 and .01
+50            How do the numbers change when alpha is changed?
+51
+52            How does this sample violate the Central Limit Theorem?
+53
+54            Challenge: Check the distribution of age_dx using what you
+55            already know about plotting with proc univariate.               */

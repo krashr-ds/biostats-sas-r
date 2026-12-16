@@ -1,0 +1,67 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Getting Your Feet Wet With SAS
+4             Adjusted Relative Risk with Cochran-Mantel-Haenszel Testing
+5             Reading p. 377; Code example: The SAS Institute  */
+6
+7          /* Comparing the risk of two groups, controlling for another factor
+8
+9          	The Cochran-Mantel-Haenszel method (cmh) is an extension of the
+10         	chi-square method and is applied when interest lies in comparing
+11         	two groups in terms of a dichotomous outcome over several levels
+12         	of a third variable.  p. 377
+13
+14         	In this example, the data set 'Migraine' contains hypothetical
+15         	data for a clinical trial of migraine treatment. Subjects of both
+16         	genders receive either a new drug therapy or a placebo. Their
+17         	response to treatment is coded as 'Better' or 'Same'. The data
+18         	are recorded as cell counts, and the number of subjects for each
+19         	treatment and response combination is recorded in the variable
+20         	'Count'.
+21
+22         	*/
+23
+24         data Migraine;
+25               input Gender $ Treatment $ Response $ Count @@;
+26               datalines;
+31            ;
+32
+33
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.MIGRAINE has 8 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34         /* The following 'PROC FREQ' statements create a multiway table
+35         stratified by 'gender', where 'treatment' forms the rows and
+36         response forms the columns. The CMH option produces the
+37         Cochran-Mantel-Haenszel statistics. For this stratified
+38         table, estimates of the common relative risk and the Breslow-Day
+39         test for homogeneity of the odds ratios are also displayed.
+40
+41         The NOPRINT option suppresses the display of the contingency tables. */
+42
+43         proc freq data=Migraine;
+44             tables Gender*Treatment*Response / cmh alpha=0.05;
+45             weight Count;
+46             title 'Clinical Trial for Treatment of Migraine Headaches';
+47         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+48
+49
+50
+51         /* Does the association between treatment and response remain strong after controlling for gender?
+52            What is the probability of migraine improvement with the new drug?
+53
+54
+55            Challenge: Interpret the Breslow-Day Test.
+56            Is there a significant gender difference in the odds ratios?
+57         */

@@ -1,0 +1,44 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Getting Your Feet Wet With SAS
+4             Example 2.3 The Empirical Rule
+5             Reading p. 35; Code p. 61      */
+6
+7          /* Age Data Example */
+8
+9          options ps=64 ls=80;
+NOTE: Option PS changed to 64.
+NOTE: Option LS changed to 80.
+10
+11         data in;
+12         	input age;
+13
+14         label age="Age in Years";
+15
+16         cards;
+68         run;
+
+NOTE: The data set WORK.IN has 51 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+69
+70         title 'Summary Statistics: Age';
+71
+72         proc univariate plot;
+73         	var age;
+74         run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.15 seconds
+      cpu time            0.13 seconds
+      
+
+75
+76         /* How closely does the Empirical Rule reflect the distribution of this data?
+77            Play with the cards values and re-run the code.
+78            How do the percentages (and the graph) change?                            */
+79
+80

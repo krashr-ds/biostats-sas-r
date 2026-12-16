@@ -1,0 +1,40 @@
+                Gender, Treatment Relationships and Independence               1
+                                        11:46 Wednesday, December 16, 2026
+
+                               The FREQ Procedure
+
+                             Table of gender by trt
+
+                  gender     trt
+
+                  Frequency|
+                  Percent  |
+                  Row Pct  |
+                  Col Pct  |diet    |insulin |oral    |  Total
+                  ---------+--------+--------+--------+
+                  female   |    147 |    256 |    435 |    838
+                           |   8.65 |  15.06 |  25.59 |  49.29
+                           |  17.54 |  30.55 |  51.91 |
+                           |  50.00 |  44.21 |  52.60 |
+                  ---------+--------+--------+--------+
+                  male     |    147 |    323 |    392 |    862
+                           |   8.65 |  19.00 |  23.06 |  50.71
+                           |  17.05 |  37.47 |  45.48 |
+                           |  50.00 |  55.79 |  47.40 |
+                  ---------+--------+--------+--------+
+                  Total         294      579      827     1700
+                              17.29    34.06    48.65   100.00
+
+                     Statistics for Table of gender by trt
+
+             Statistic                     DF       Value      Prob
+             ------------------------------------------------------
+             Chi-Square                     2      9.6519    0.0080
+             Likelihood Ratio Chi-Square    2      9.6684    0.0080
+             Mantel-Haenszel Chi-Square     1      2.6751    0.1019
+             Phi Coefficient                       0.0753
+             Contingency Coefficient               0.0751
+             Cramer's V                            0.0753
+
+                               Sample Size = 1700
+

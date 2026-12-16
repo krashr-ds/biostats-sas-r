@@ -1,0 +1,48 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Problem 1; pg. 404 */
+4
+5          options ps=62 ls=80;
+NOTE: Option PS changed to 62.
+NOTE: Option LS changed to 80.
+6
+7          proc format;
+8            value eventf 1='yes' 2='no';
+9            value grpf 1='Therapy 1' 2='Therapy 2';
+10
+11         run;
+NOTE: Format EVENTF has been output.
+NOTE: Format GRPF has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+12
+13         data in;
+14           input group complications f;
+15           format complications eventf. group grpf.;
+16
+17         cards;
+22         run;
+
+NOTE: The data set WORK.IN has 4 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24         proc freq;
+25           tables group*complications/nocol nopercent
+26             expected relrisk chisq;
+27
+28         weight f;
+29
+30         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

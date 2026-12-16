@@ -1,0 +1,64 @@
+                            Summary Statistics: Age                            1
+                                        11:45 Wednesday, December 16, 2026
+
+                            The UNIVARIATE Procedure
+                         Variable:  age  (Age in Years)
+
+                                    Moments
+
+        N                          51    Sum Weights                 51
+        Mean               71.3137255    Sum Observations          3637
+        Std Deviation       6.4358067    Variance            41.4196078
+        Skewness           0.57609039    Kurtosis            -0.2678579
+        Uncorrected SS         261439    Corrected SS        2070.98039
+        Coeff Variation    9.02463958    Std Error Mean      0.90119319
+
+
+                           Basic Statistical Measures
+ 
+                 Location                    Variability
+
+             Mean     71.31373     Std Deviation            6.43581
+             Median   71.00000     Variance                41.41961
+             Mode     65.00000     Range                   27.00000
+                                   Interquartile Range     10.00000
+
+
+                           Tests for Location: Mu0=0
+ 
+                Test           -Statistic-    -----p Value------
+
+                Student's t    t  79.13256    Pr > |t|    <.0001
+                Sign           M      25.5    Pr >= |M|   <.0001
+                Signed Rank    S       663    Pr >= |S|   <.0001
+
+
+                            Quantiles (Definition 5)
+ 
+                             Level         Quantile
+
+                             100% Max            87
+                             99%                 87
+                             95%                 85
+                             90%                 79
+                             75% Q3              76
+                             50% Median          71
+                             25% Q1              66
+                             10%                 65
+                             5%                  63
+                             1%                  60
+                             0% Min              60
+
+
+                              Extreme Observations
+ 
+                      ----Lowest----        ----Highest---
+ 
+                      Value      Obs        Value      Obs
+
+                         60        1           82       47
+                         62        2           83       48
+                         63        3           85       49
+                         64        5           85       50
+                         64        4           87       51
+

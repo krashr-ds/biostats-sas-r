@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_power_effect_size",
+  "source_file": "5PowerAndES.sas",
+  "source_blob_sha": "bd28f42b49e1053a133de6919ca67957a149ef76",
+  "source_commit": "062edb0460b3e1f8a96a56860fb2997ffc7e46e7",
+  "notes": "Script submitted byte-identical; data is the script's own inline cards/datalines; only addition is the autoexec row cap."
+}
