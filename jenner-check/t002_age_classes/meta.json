@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_age_classes",
+  "source_file": "2AgeClasses.sas",
+  "source_blob_sha": "b7d2cf0ba911adcb04d072c1c3aaf3fb01bb92ad",
+  "source_commit": "062edb0460b3e1f8a96a56860fb2997ffc7e46e7",
+  "notes": "Script submitted byte-identical; data is the script's own inline cards/datalines; only addition is the autoexec row cap."
+}

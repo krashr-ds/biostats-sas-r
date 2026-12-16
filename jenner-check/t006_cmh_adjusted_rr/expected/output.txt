@@ -1,0 +1,90 @@
+                                   Clinical Trial for Treatment of Migraine Headaches                                  1
+                                                                                11:46 Wednesday, December 16, 2026
+
+                                                   The FREQ Procedure
+
+                                            Table 1 of Treatment by Response
+                                             Controlling for Gender=female
+
+                                          Treatment     Response
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |Better  |Same    |  Total
+                                          ---------+--------+--------+
+                                          Active   |     16 |     11 |     27
+                                                   |  30.77 |  21.15 |  51.92
+                                                   |  59.26 |  40.74 |
+                                                   |  76.19 |  35.48 |
+                                          ---------+--------+--------+
+                                          Placebo  |      5 |     20 |     25
+                                                   |   9.62 |  38.46 |  48.08
+                                                   |  20.00 |  80.00 |
+                                                   |  23.81 |  64.52 |
+                                          ---------+--------+--------+
+                                          Total          21       31       52
+                                                      40.38    59.62   100.00
+
+
+                                            Table 2 of Treatment by Response
+                                              Controlling for Gender=male
+
+                                          Treatment     Response
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |Better  |Same    |  Total
+                                          ---------+--------+--------+
+                                          Active   |     12 |     16 |     28
+                                                   |  22.22 |  29.63 |  51.85
+                                                   |  42.86 |  57.14 |
+                                                   |  63.16 |  45.71 |
+                                          ---------+--------+--------+
+                                          Placebo  |      7 |     19 |     26
+                                                   |  12.96 |  35.19 |  48.15
+                                                   |  26.92 |  73.08 |
+                                                   |  36.84 |  54.29 |
+                                          ---------+--------+--------+
+                                          Total          19       35       54
+                                                      35.19    64.81   100.00
+
+
+                                   Clinical Trial for Treatment of Migraine Headaches                                  2
+                                                                                11:46 Wednesday, December 16, 2026
+
+                                                   The FREQ Procedure
+
+                                      Summary Statistics for Treatment by Response
+                                                 Controlling for Gender
+
+                               Cochran-Mantel-Haenszel Statistics (Based on Table Scores)
+
+                            Statistic    Alternative Hypothesis    DF       Value      Prob
+                            ---------------------------------------------------------------
+                                1        Nonzero Correlation        1      8.3052    0.0040
+                                2        Row Mean Scores Differ     1      8.3052    0.0040
+                                3        General Association        1      8.3052    0.0040
+
+
+                                          Common Odds Ratio and Relative Risks
+
+                    Statistic                  Method                Value     95% Confidence Limits
+                    --------------------------------------------------------------------------------
+                    Odds Ratio                 Mantel-Haenszel      3.3132       1.4456       7.5934
+                                               Logit                3.2941       1.4182       7.6515
+                    Relative Risk (Column 1)   Mantel-Haenszel      2.1636       1.2336       3.7948
+                                               Logit                2.1059       1.1951       3.7108
+                    Relative Risk (Column 2)   Mantel-Haenszel      0.6420       0.4705       0.8761
+                                               Logit                0.6613       0.4852       0.9013
+
+                                                  Breslow-Day Test for
+                                               Homogeneity of Odds Ratios
+
+                                      Chi-Square                           1.4929
+                                      DF                                        1
+                                      Pr > ChiSq                           0.2218
+
+                                                Total Sample Size = 106
+

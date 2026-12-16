@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-16T11:46:21.435026Z",
+  "_captured_run_id": "r_e4b848d2132b4efc9513af34e3cc481b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.IN has 6 observations and 3 variables.",
+    "NOTE: PROCEDURE FREQ used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

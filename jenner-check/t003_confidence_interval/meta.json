@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_confidence_interval",
+  "source_file": "4CI.sas",
+  "source_blob_sha": "e5d259628b3df7a5458e95ea35c58c39d81d2233",
+  "source_commit": "062edb0460b3e1f8a96a56860fb2997ffc7e46e7",
+  "notes": "Script submitted byte-identical; data is the script's own inline cards/datalines; only addition is the autoexec row cap."
+}

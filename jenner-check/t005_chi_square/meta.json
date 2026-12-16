@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_chi_square",
+  "source_file": "6Chi-Square.sas",
+  "source_blob_sha": "0ab23148d07b060a529c5885dd3af866cb9c27f3",
+  "source_commit": "062edb0460b3e1f8a96a56860fb2997ffc7e46e7",
+  "notes": "Script submitted byte-identical; data is the script's own inline cards/datalines; only addition is the autoexec row cap."
+}

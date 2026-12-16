@@ -1,0 +1,68 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Getting Your Feet Wet With SAS
+4             Example 2.9 Distribution of Age Classes
+5             Reading p. 49; Code p. 65      */
+6
+7          /* A sample of 51 individuals are selected for participation
+8             in a study of cardiovascular risk factors.  The following
+9             data represent the ages of enrolled individuals, measured
+10            in years.  Organize the subjects into age classes, and
+11            summarize the age classes data using SAS.                 */
+12
+13         options ps=64 ls=80;
+NOTE: Option PS changed to 64.
+NOTE: Option LS changed to 80.
+14         data in;
+15         	input age;
+16
+17         if age le 60 then ageclass = '<60';
+18         	else if 60 le age le 64 then ageclass = '60-64';
+19         	else if 65 le age le 69 then ageclass = '65-69';
+20         	else if 70 le age le 74 then ageclass = '70-74';
+21         	else if 75 le age le 79 then ageclass = '75-79';
+22         	else if 80 le age le 84 then ageclass = '80-84';
+23         	else if 85 le age le 89 then ageclass = '85-89';
+24         else ageclass = '90+';
+25
+26         cards;
+78         run;
+
+NOTE: The data set WORK.IN has 51 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+79
+80         title 'Frequency Distribution Table: Age Classes';
+81         proc freq;
+82         	tables ageclass;
+83         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+84
+85         title 'Frequency Histogram: Age Classes';
+86         proc chart;
+87         	vbar ageclass/levels=6 space=0 width=10;
+88         run;
+NOTE: There were 51 observations read from the data set WORK.IN.
+NOTE: PROCEDURE CHART used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90
+91         /* Is the age class data normally distributed?
+92            Play with the cards values and re-run the code.
+93            How does the distribution change?
+94            Change cards values, and then levels, width of histogram.
+95
+96            Challenge: Can you write your own SAS code to change a
+97            continuous variable to categorical?  How about BMI groups,
+98            or levels of hypertensive disease?                          */

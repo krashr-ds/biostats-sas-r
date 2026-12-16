@@ -1,0 +1,55 @@
+                               The Jenner System                               1
+                                        11:46 Wednesday, December 16, 2026
+
+                               The FREQ Procedure
+
+                        Table of group by complications
+
+                      group     complications
+
+                      Frequency|
+                      Expected |
+                      Row Pct  |yes     |no      |  Total
+                      ---------+--------+--------+
+                      Therapy 1|     89 |    911 |   1000
+                               |    108 |    892 |
+                               |   8.90 |  91.10 |
+                      ---------+--------+--------+
+                      Therapy 2|    127 |    873 |   1000
+                               |    108 |    892 |
+                               |  12.70 |  87.30 |
+                      ---------+--------+--------+
+                      Total         216     1784     2000
+
+                 Statistics for Table of group by complications
+
+             Statistic                     DF       Value      Prob
+             ------------------------------------------------------
+             Chi-Square                     1      7.4946    0.0062
+             Likelihood Ratio Chi-Square    1      7.5296    0.0061
+             Continuity Adj. Chi-Square     1      7.1053    0.0077
+             Mantel-Haenszel Chi-Square     1      7.4909    0.0062
+             Phi Coefficient                      -0.0612
+             Contingency Coefficient               0.0611
+             Cramer's V                           -0.0612
+
+                       Fisher's Exact Test
+                       ----------------------------------
+                       Cell (1,1) Frequency (F)        89
+                       Left-sided Pr <= F          0.0038
+                       Right-sided Pr >= F         0.9976
+
+                       Table Probability (P)       0.0014
+                       Two-sided Pr <= P           0.0076
+
+
+                         Odds Ratio and Relative Risks
+
+       Statistic                        Value       95% Confidence Limits
+       ------------------------------------------------------------------
+       Odds Ratio                      0.6716        0.5043        0.8943
+       Relative Risk (Column 1)        0.7008        0.5423        0.9056
+       Relative Risk (Column 2)        1.0435        1.0121        1.0759
+
+                               Sample Size = 2000
+

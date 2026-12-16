@@ -1,0 +1,73 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Getting Your Feet Wet With SAS
+4             Example 5.14 Power and Effect Size
+5             Reading p. 210; Code p. 216  */
+6
+7          /* Sample Size Requirements
+8
+9             We wish to conduct the following test at the 5% level of significance:
+10            H(0): mu = 100 vs. H(a) mu does not = 100
+11
+12            How many subjects would be required to ensure that the probability
+13            of detecting a 5 (or a 3) unit difference is 80% (power = .80)?
+14            Also consider scenarios with 90% power and assume sigma = 9.5      */
+15
+16         options ps=64 ls=80;
+NOTE: Option PS changed to 64.
+NOTE: Option LS changed to 80.
+17         data in;
+18         	input alpha power mu0 mu1 sigma;
+19
+20         z_alpha2 = probit(1-alpha/2);
+21         z_alpha1 = probit(1-alpha);
+22         beta = 1-power;
+23         z_beta = probit(1-beta);
+24         es = abs(mu1-mu0)/sigma;
+25         tempn_2 = ((z_alpha2 + z_beta)/ es)**2;
+26         tempn_1 = ((z_alpha1 + z_beta)/ es)**2;
+27         n_2 = ceil(tempn_2);
+28         n_1 = ceil(tempn_1);
+29
+30         /* Inputs:
+31            alpha: level of significance
+32            power: range 0.0 to 1.0
+33            mu0: mean under the null hypothesis
+34            mu1: mean under the alternative hypothesis
+35            sigma: standard deviation                       */
+36
+37
+38         cards;
+43         run;
+
+NOTE: The data set WORK.IN has 4 observations and 14 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44
+45         title 'Power / Effect Size';
+46
+47         proc print;
+48         	var alpha beta mu0 mu1 sigma power es n_2 n_1;
+49         run;
+
+NOTE: There were 4 observations read from the data set WORK.IN.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+50
+51
+52
+53         /* Based on the output:
+54            What is the sample size needed for a 5 unit change under 80% power?
+55            What is the sample size needed for a 3 unit change under 90% power?
+56
+57            Re-run the code changing alpha, mean, unit change, power and other variables.
+58
+59            What do you notice?
+60         */

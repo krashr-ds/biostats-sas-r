@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-16T11:46:21.436033Z",
+  "_captured_run_id": "r_96fd26a93b90417aa97b205531bf9165",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.MIGRAINE has 8 observations and 4 variables.",
+    "NOTE: PROCEDURE FREQ used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

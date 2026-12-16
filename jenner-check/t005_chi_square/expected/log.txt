@@ -1,0 +1,57 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Getting Your Feet Wet With SAS
+4             Example 7.13 Chi-Square Test of Independence
+5             Reading p. 322; Code p. 338  */
+6
+7          /* Is there a relationship between gender and treatment regimen?
+8
+9             Suppose an investigator is interested in evaluating whether or not
+10            treatment regimens differ by gender.  Restricting our analyes to the
+11            HMO patients, the following table displays the number of male and
+12            female patients according to their treatment regimens.  Based on the
+13            data, is there evidence of a significant relationship between gender
+14            and treatment regimen among the HMO patients?  Test if there is a
+15            relationship between site and treatment regimen using the chi-square
+16            test of independence in SAS.                                         */
+17
+18         options ps=62 ls=80;
+NOTE: Option PS changed to 62.
+NOTE: Option LS changed to 80.
+19         data in;
+20         	input gender $ trt $ count;
+21
+22
+23         cards;
+30         run;
+
+NOTE: The data set WORK.IN has 6 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+31
+32         title 'Gender, Treatment Relationships and Independence';
+33
+34         proc freq;
+35         	tables gender*trt/chisq alpha=0.05;
+36         	weight count;
+37         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38
+39
+40
+41         /* The null hypothesis H(0) is 'Gender and Treatment Regimen are independent.'
+42            State the alternative hypothesis.
+43            What is the test statistic (chi-squared)?
+44            What is the critical value and decision rule?
+45
+46            Do we reject the null hypothesis in this case?
+47            Is there a relationship between gender and treatment type?
+48         */

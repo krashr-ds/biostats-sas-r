@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_cmh_adjusted_rr",
+  "source_file": "7CMHAdjustedRR.sas",
+  "source_blob_sha": "d4a6b1e6cc404e0b9bebccc6bca35fda2be10568",
+  "source_commit": "062edb0460b3e1f8a96a56860fb2997ffc7e46e7",
+  "notes": "Script submitted byte-identical; data is the script's own inline cards/datalines; only addition is the autoexec row cap."
+}
